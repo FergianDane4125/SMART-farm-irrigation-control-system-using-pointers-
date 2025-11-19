@@ -1,0 +1,6 @@
+﻿  SMART farm irrigation control system.cpp
+C:\Users\festrada\source\repos\SMART farm irrigation control system\SMART farm irrigation control system\SMART farm irrigation control system.cpp(37,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\festrada\source\repos\SMART farm irrigation control system\SMART farm irrigation control system\SMART farm irrigation control system.cpp(43,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\festrada\source\repos\SMART farm irrigation control system\SMART farm irrigation control system\SMART farm irrigation control system.cpp(48,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\festrada\source\repos\SMART farm irrigation control system\SMART farm irrigation control system\SMART farm irrigation control system.cpp(53,26): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  SMART farm irrigation control system.vcxproj -> C:\Users\festrada\source\repos\SMART farm irrigation control system\x64\Debug\SMART farm irrigation control system.exe
